@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/SteamLobby/Bootstrap.unity
+    guid: 9bb170dd3f812bd41ba0d2e986d16a6e
+  - enabled: 1
+    path: Assets/SteamLobby/Scripts/MainMenuScene.unity
+    guid: 16ab18c6ecf722245aadf776b7e0284d
+  - enabled: 1
+    path: Assets/Scenes/MainHub.unity
+    guid: e1872ce5b7a69a34a9098328717a7168
+  m_configObjects: {}
